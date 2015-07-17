@@ -1,0 +1,258 @@
+#Mybase v7更新记录
+此页用来记录Mybase v7的更新记录
+
+官网链接如下：
+[http://www.wjjsoft.com/mybase_v7_changelog.html](http://www.wjjsoft.com/mybase_v7_changelog.html)
+
+> **注意：
+> 以下仅为个人翻译版，均为个人理解。如对本翻译版本有疑问，请以官网内容为准并自行查阅以上官网相关内容。**
+
+## Version 7.0.0 Beta-20 (under development) ##
+
+1. Plugin: Syntax highlight for source code  
+插件：代码高亮
+
+1. Plugin: Insert quick text from a list of user-defined *.q.txt files  
+插件：使用自定义的.q.tx文件插入快捷文字
+
+1. Plugin: Set background color of selected cells in HTML table  
+插件：设置表格单元格背景色
+
+1. Plugin: Resize HTML table  
+插件：重设html表格宽度
+
+1. Plugin: Resize selected columns within HTML tables  
+插件：重设html表格列宽度
+
+1. Plugin: Import MS-Outlook items  
+插件：导入MS-Outlook内容
+
+1. Plugin: Edit data fields [key=value] within a fillable form  
+插件：添加编辑[key=value]格式的数据
+
+1. Plugin: Export data records to CSV file  
+插件：导出[key=value]到csv文件
+
+1. Plugin: Recovery database  
+插件：恢复数据库
+
+1. Enabled item HTML content to embed (link) local images stored in the database folder  
+增加：信息节点可以嵌入（链接）保存于数据库中的图片
+
+1. Enabled the plugin 'Edit plain text' to work with .md documents  
+增强：编辑纯文本可以打开.md附件
+
+1. Ability to list out unlabelled info items  
+增加：列出未加标签的条目
+
+1. Attempts to download linked images via http when copying HTML content from web browsers  
+增强：当从网页复制内容时，尝试下载链接图片
+
+1. Improvements on HTML table editings (table/columns resizing and custom background color)  
+增强：表格编辑功能
+
+1. Improvements on inserting plain text into HTML content for much better performance  
+增强：大幅提升插入纯文本的性能
+
+1. Improvements on listing labelled info items for better performance  
+增强：提升列出标签条目性能
+
+1. Improvements on definition of bookmarks inside documents  
+增强：节点内容内部书签（锚点）
+
+1. Improvements on the Reminder window with more controls  
+增强：提醒窗口功能
+
+1. JSAPI: added a new paramater into plugin.setTextContent(), for loading HTML content or non-HTML content to be rendered and displayed in the HTML editor  
+JSAPI：为[plugin.setTextContent()](http://www.wjjsoft.com/mybase_v7_jsapi.html#plugin_setTextContent)加入一个新参数
+1. JSAPI: added a new function plugin.setDomReadonly(), for toggling the readonly or editable flag within the HTML editor  
+JSAPI：增加新函数[plugin.setDomReadonly()](http://www.wjjsoft.com/mybase_v7_jsapi.html#plugin_setDomReadonly)
+
+1. JSAPI: changes to the API function plugin.getSelectedAttachments(), for consistency with the new API Specs.  
+JSAPI：修改[plugin.getSelectedAttachments()](http://www.wjjsoft.com/mybase_v7_jsapi.html#plugin_getSelectedAttachments)
+
+1. JSAPI: added a new function input(), for displaying multiple input fields in a popup window  
+JSAPI：增加新函数[input()](http://www.wjjsoft.com/mybase_v7_jsapi.html#input)
+
+1. JSAPI: added the CAppWord class and relevant member functions, for data exchange with MS-Word via OLE-Automation  
+JSAPI：增加[CAppWord](http://www.wjjsoft.com/mybase_v7_jsapi.html#CAppWord)类
+
+1. JSAPI: added the CAppOutlook class and relevant member functions, for data exchange with MS-Outlook via OLE-Automation  
+JSAPI：增加[CAppOutlook](http://www.wjjsoft.com/mybase_v7_jsapi.html#CAppOutlook)类
+
+1. JSAPI: added the CByteArray class, for maniplulating a series of bytes within an Array  
+JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArray)类
+
+1. Refactor most of existing js plugins with the new JSAPI input() function for better usability  
+增强：使用新的JSAPI input()重新编写大部分js插件
+
+1. Bugfix: the outline pane may not show up if the pane was kept hidden at last exit  
+修正：大纲在上次关闭程序时为隐藏状态时，再次打开程序不显示的问题
+
+1. Enabled to define individual text attributes in stylesheets  
+增强：可以使用stylesheets自定义文本格式
+
+1. Added a few pre-defined stylesheet items  
+增加：预设的一些stylesheet
+
+1. Added a dialog box for inserting custom HTML table  
+增加：为插入html表格功能添加对话框
+
+1. Added the 'Open default content' and 'Auto-select to open' tool button on the content header bar  
+增加：在“打开缺省文本内容”和“自动显示首选内容”
+
+1. Added 'Custom styles' for individual info items to be highlighted in different font name/size/styles/colors  
+增加：自定义大纲文字的字体，颜色，大小
+
+1. Added the action 'Click column header to sort items' within the plugins list  
+增加：插件管理可以排序
+
+1. Added the 'Delete' button in the 'Attachment - Open with' dialog box  
+增加：在【附件->打开方式->指定程序打开】对话框增加删除按钮
+
+1. Added the 'Show lines' option for the Outline tree view  
+增加：在【查看->选项->大纲】加入“显示大纲连线”的选项
+
+## Version 7.0.0 Beta-19 ##
+1. Tool button: 'Insert hyperlink ...'  
+添加工具栏按钮“插入网址”
+
+1. Tool button: 'Insert attachment link ...', with multi-selection enabled  
+添加工具栏“插入附件链接”，支持多选批量插入
+
+1. Allow to copy/paste cells/rows/tables from MS-Excel  
+支持从MS-Excel复制表格，行。
+
+1. Auto-import linked images (if any) when copying HTML contents from MS-Word  
+复制MS-Word里html内容时自动导入带链接的图片
+
+1. Fix: ignore duplicate image links when copying online HTML contents  
+修正：复制html时忽略相同图片链接的问题。
+
+1. Bugfix: backslashes not working when copying HTML content  
+修正：复制html时，反斜杠（\）不生效的问题。
+
+1. Bugfix: hyperlinks to local files (e.g. file:///d:/dir/...) may not work  
+修正：到本地文件链接 (e.g. file:///d:/dir/...)不生效的问题。
+
+1. Bugfix: custom icons' label text not replicated while replicating database  
+修正：复制数据库时自定义图标名称丢失的问题。
+
+1. JSAPI bindings for MS-Word (Windows)  
+MS-Word与JSAPI的绑定（Windows版）
+
+1. Export MS-Word outline (Windows)  
+导出MS-Word大纲（Windows版）
+
+1. Import MS-Word outline (Windows)  
+导入MS-Word大纲（Windows版）
+
+1. Bugfix: a bug in the HTML document parser with self-closing HTML elements may cause the program to crash during indexing/searching  
+修正：索引，搜索时崩溃的问题
+
+1. Bugfix: custom text styles (bold/italic/underline) not working for new item content  
+修正：自定义文字格式（加粗，斜体，下划线）在新条目内容不生效的问题
+
+1. Show item titles on the status-bar during indexing  
+搜索时状态条线索当前条目的标题
+
+1. Workaround: within the inbuilt HTML editor, Text Input Method not working well on dark backgrounds (HSV:V<128)  
+在HTML编辑器里，由于背景为深色不显示输入内容的问题
+
+1. Added the Capture/Share menus; The Capture menu contains 'Import ...' specific utilities, while the Share menu contains 'Export ...' specific utilities  
+加入 捕获 和 分享 菜单
+
+1. Plugin: Tools - Reveal internal data, which allows to view and modify internal data files; Do not modify internal data files by hand unless you have to fix broken links  
+增加 工具 - 内部链接数据 工具
+
+1. Enabled clipboard monitor to download linked images when copying web contents from web browsers or MS-Word  
+剪贴板监视加入图片下载支持
+
+1. Enabled clipboard monitor to copy contents from MS-Word/Excel including tables/cells/images  
+剪贴板监视加入从 MS-Word/Excel复制表格图片的支持
+
+1. Added the Paragraph menu, which contains the paragraph specific formatting utilities  
+加入段落菜单（包含段落相关设置的工具）
+
+1. Added: Paragraph - Single line spacing, One and half line spacing and Double line spacing  
+加入 段落 - 单倍行距，1.5倍行距，2倍行距
+
+1. Bugfix: line-spacing not working well with multiple paragraphs selected  
+修正：行间距在多段选择时的问题
+
+
+## Version 7.0.0 Beta-18 ##
+1. WebCollect addon for Mozilla Firefox  
+用于Firefox浏览器的WebCollect插件
+
+1. WebCollect addon for Google Chrome  
+用于Google Chrome浏览器的WebCollect插件
+
+1. Context menu: Copy image  
+复制图片
+
+1. Context menu: Copy image URL  
+实用工具（图片）：复制图片链接
+
+1. Context menu: Save image as  
+实用工具（图片）：图片另存为
+
+1. Context menu: Resize image  
+实用工具（图片）：图片尺寸
+
+1. Context menu: Rotate image  
+实用工具（图片）：旋转图片
+
+1. Auto-download linked images (if any) when copying HTML content from web browsers  
+从浏览器复制html内容时，自动下载链接图片
+
+1. Auto-grab linked images (if any) when copying HTML content from MSWord  
+从word复制html内容时自动获取链接图片
+
+1. Drag-drop embedded images into the attachment list to save the image data as attachments  
+把html里嵌入的图片拖到附件栏，会以附件形式保存图片
+
+1. Drag-drop attached png/jpg/gif/bmp files into HTML editor to insert the images into HTML content  
+拖图片附件png/jpg/gif/bmp进html编辑器，即可插入图片
+
+1. Drag-drop non-graphic attachments into HTML editor to insert hyperlinks  
+拖非图片附件进html编辑器，即可插入链接
+
+1. Drag-drop info items into HTML editor to make hyperlinks; The CTRL key modifier is needed to be held down while dragging info items into current item content  
+按ctrl按钮的同时，把条目拖到html编辑器即插入链接。
+
+1. Support of hyperlinks to attachments stored in either current or any other info items; Clicking on a hyperlink triggers the linked attachment to be open externally with the associated program  
+在编辑链接框中，通过“插入附件链接”菜单，支持链接到任意节点的附件链接。
+
+1. Edit - Text Utilities: Make selected text fields into HTML table  
+编辑 - 实用工具（文本）：转换文本为表格
+
+1. Edit - Text Utilities: Make selected text upper/lower case  
+编辑 - 实用工具（文本）：转换为大写，小写字母
+
+1. Edit - Text Utilities: Sort selected text lines  
+编辑 - 实用工具（文本）：文本行排序
+
+1. Edit - Text Utilities: Remove unwanted spaces from selected text  
+编辑 - 实用工具（文本）：清除多余空白
+
+1. Customizable zoom level for tool buttons, so it can work with high resolution monitors  
+增加“工具按钮显示缩放系数”，可以调高系数便与在高分辨率屏幕上使用
+
+1. Display a lighter text in database Tabs with unified title bar on Mac  
+改进Mac系统上文字显示
+
+1. Substituted inbuilt file parser for external txt/htm DLLs to parse text/html content during indexing and searching  
+使在索引和搜索时使用用自带dll分析。
+
+1. Added the monthly calendar view  
+添加日历月视图
+
+1. Drag-drop .nyf file into main window to be open as database  
+当把.nyf文件拖到主窗口将会打开此数据库文件
+
+1. Syntax highlighter for html source  
+编辑html源代码语法高亮
+
+1. Save and restore toolbar position  
+保存，恢复工具栏位置
