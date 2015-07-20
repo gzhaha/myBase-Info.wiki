@@ -13,7 +13,7 @@
 插件：代码高亮
 
 1. Plugin: Insert quick text from a list of user-defined *.q.txt files  
-插件：使用自定义的.q.tx文件插入快捷文字
+插件：使用自定义的 *.q.txt文件插入快捷文字
 
 1. Plugin: Set background color of selected cells in HTML table  
 插件：设置表格单元格背景色
