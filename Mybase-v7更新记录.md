@@ -10,31 +10,31 @@
 ## Version 7.0.0 Beta-20 (under development) ##
 
 1. Plugin: Syntax highlight for source code  
-插件：代码高亮
+插件：增加代码高亮
 
 1. Plugin: Insert quick text from a list of user-defined *.q.txt files  
-插件：使用自定义的 *.q.txt文件插入快捷文字
+插件：增加使用自定义的 *.q.txt文件插入快捷文字
 
 1. Plugin: Set background color of selected cells in HTML table  
-插件：设置表格单元格背景色
+插件：增加设置表格单元格背景色
 
 1. Plugin: Resize HTML table  
-插件：重设html表格宽度
+插件：增加重设html表格宽度
 
 1. Plugin: Resize selected columns within HTML tables  
-插件：重设html表格列宽度
+插件：增加重设html表格列宽度
 
 1. Plugin: Import MS-Outlook items  
-插件：导入MS-Outlook内容
+插件：增加导入MS-Outlook内容
 
 1. Plugin: Edit data fields [key=value] within a fillable form  
-插件：添加编辑[key=value]格式的数据
+插件：增加添加编辑 [key=value] 格式的数据
 
 1. Plugin: Export data records to CSV file  
-插件：导出[key=value]到csv文件
+插件：增加导出 [key=value] 格式的数据到csv文件  
 
 1. Plugin: Recovery database  
-插件：恢复数据库
+插件：增加恢复数据库插件，可以通过菜单【文件 -> 维护】找到
 
 1. Enabled item HTML content to embed (link) local images stored in the database folder  
 增加：信息节点可以嵌入（链接）保存于数据库中的图片
@@ -65,6 +65,7 @@
 
 1. JSAPI: added a new paramater into plugin.setTextContent(), for loading HTML content or non-HTML content to be rendered and displayed in the HTML editor  
 JSAPI：为[plugin.setTextContent()](http://www.wjjsoft.com/mybase_v7_jsapi.html#plugin_setTextContent)加入一个新参数
+
 1. JSAPI: added a new function plugin.setDomReadonly(), for toggling the readonly or editable flag within the HTML editor  
 JSAPI：增加新函数[plugin.setDomReadonly()](http://www.wjjsoft.com/mybase_v7_jsapi.html#plugin_setDomReadonly)
 
@@ -99,19 +100,25 @@ JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArra
 增加：为插入html表格功能添加对话框
 
 1. Added the 'Open default content' and 'Auto-select to open' tool button on the content header bar  
-增加：在“打开缺省文本内容”和“自动显示首选内容”
+增加：在输入内容区域上方加入“打开缺省文本内容”和“自动显示首选内容”按钮
 
 1. Added 'Custom styles' for individual info items to be highlighted in different font name/size/styles/colors  
-增加：自定义大纲文字的字体，颜色，大小
+增加：自定义大纲文字的字体，颜色，大小等
 
 1. Added the action 'Click column header to sort items' within the plugins list  
-增加：插件管理可以排序
+增加：插件管理窗口可以对插件排序
 
 1. Added the 'Delete' button in the 'Attachment - Open with' dialog box  
-增加：在【附件->打开方式->指定程序打开】对话框增加删除按钮
+增加：在【附件 -> 打开方式 -> 指定程序打开】对话框增加删除按钮
 
 1. Added the 'Show lines' option for the Outline tree view  
-增加：在【查看->选项->大纲】加入“显示大纲连线”的选项
+增加：在【查看 -> 选项 -> 大纲】加入“显示大纲连线”的选项  
+
+1. Added the 'Find/Replace' function in the 'Edit plain text' and 'Edit Html source' plugins  
+增加：在“编辑HTML源代码”和“编辑纯文本”加入“寻找/替换”功能
+
+1. Added the 'Font size' option in the 'Edit plain text' and 'Edit Html source' plugins  
+增加：在“编辑HTML源代码”和“编辑纯文本”加入定义字体大小的选项
 
 ## Version 7.0.0 Beta-19 ##
 1. Tool button: 'Insert hyperlink ...'  
