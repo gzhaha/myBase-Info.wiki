@@ -9,8 +9,8 @@
 
 ## Version 7.0.0 Beta-20 (under development) ##
 
-1. Plugin: Syntax highlight for source code  
-插件：增加代码高亮
+1. Plugin: Syntax highlight for source code (C/C++, Javascript, Java, C#, PHP, SQL, Perl, VB, Delphi, Ruby, GO, R, Python, Bash, Objective C, Swift, etc.)  
+插件：增加代码高亮，支持(C/C++, Javascript, Java, C#, PHP, SQL, Perl, VB, Delphi, Ruby, GO, R, Python, Bash, Objective C, Swift, 等)
 
 1. Plugin: Insert quick text from a list of user-defined *.q.txt files  
 插件：增加使用自定义的 *.q.txt文件插入快捷文字
@@ -36,32 +36,50 @@
 1. Plugin: Recovery database  
 插件：增加恢复数据库插件，可以通过菜单【文件 -> 维护】找到
 
-1. Enabled item HTML content to embed (link) local images stored in the database folder  
-增加：信息节点可以嵌入（链接）保存于数据库中的图片
+1. Plugin: Image gallery for the convenience of viewing images attached in info items  
+插件：增加查看附件图片插件
 
-1. Enabled the plugin 'Edit plain text' to work with .md documents  
+1. Plugin: Custom table style for sophisticated (IT) users to edit CSS properties for the current table with in a fillable form  
+插件：增加自定义表格风格插件，用户可以通过添加css属性实现。支持的css属性可以参考[http://www.w3.org/TR/CSS21/propidx.html](http://www.w3.org/TR/CSS21/propidx.html)
+
+1. Plugin: Add comments on the currently selected HTML content (paragraphs)  
+插件：对所选html内容加入评论，使用本功能后当鼠标放在html文本上将会出现相关内容。
+
+1. Enhancement: Enabled item HTML content to embed (link) local images stored in the database folder  
+增强：信息节点可以嵌入（链接）保存于数据库中的图片
+
+1. Enhancement: Enabled the plugin 'Edit plain text' to work with .md documents  
 增强：编辑纯文本可以打开.md附件
 
-1. Ability to list out unlabelled info items  
-增加：列出未加标签的条目
+1. Enhancement: auto-load preferred markdown content (.md attachment) if any existing in an info item  
+增强：自动加载信息节点中的md附件
 
-1. Attempts to download linked images via http when copying HTML content from web browsers  
+1. Enhancement: Attempts to download linked images via http when copying HTML content from web browsers  
 增强：当从网页复制内容时，尝试下载链接图片
 
-1. Improvements on HTML table editings (table/columns resizing and custom background color)  
-增强：表格编辑功能
+1. Enhancement: Refactor most of existing js plugins with the new JSAPI input() function for better usability  
+增强：使用新的JSAPI input()重新编写大部分js插件
 
-1. Improvements on inserting plain text into HTML content for much better performance  
-增强：大幅提升插入纯文本的性能
+1. Enhancement: more HTML table editings (table/columns resizing, background color, and custom style)
+增强：更丰富的表格编辑功能
 
-1. Improvements on listing labelled info items for better performance  
-增强：提升列出标签条目性能
+1. Enhancement: define bookmarks for paragraphs inside HTML content
+增强：在html内定义书签，节点内容内部书签（锚点）
 
-1. Improvements on definition of bookmarks inside documents  
-增强：节点内容内部书签（锚点）
+1. Enhancement: more features with the Reminder window  
+增强：提醒窗口提供更多功能
 
-1. Improvements on the Reminder window with more controls  
-增强：提醒窗口功能
+1. Enhancement: click column headers to sort plugin items  
+增加：插件管理窗口可以对插件排序
+
+1. Enhancement: check/uncheck individual text attributes on defining stylesheets  
+增强：可以使用stylesheets自定义文本格式
+
+1. Improvement: better performance with inserting plain text into HTML content  
+改进：提升插入纯文本的性能
+
+1. Improvement： better performance with listing labelled info items  
+改进：提升列出标签条目性能
 
 1. JSAPI: added a new paramater into plugin.setTextContent(), for loading HTML content or non-HTML content to be rendered and displayed in the HTML editor  
 JSAPI：为[plugin.setTextContent()](http://www.wjjsoft.com/mybase_v7_jsapi.html#plugin_setTextContent)加入一个新参数
@@ -84,14 +102,14 @@ JSAPI：增加[CAppOutlook](http://www.wjjsoft.com/mybase_v7_jsapi.html#CAppOutl
 1. JSAPI: added the CByteArray class, for maniplulating a series of bytes within an Array  
 JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArray)类
 
-1. Refactor most of existing js plugins with the new JSAPI input() function for better usability  
-增强：使用新的JSAPI input()重新编写大部分js插件
-
 1. Bugfix: the outline pane may not show up if the pane was kept hidden at last exit  
 修正：大纲在上次关闭程序时为隐藏状态时，再次打开程序不显示的问题
 
-1. Enabled to define individual text attributes in stylesheets  
-增强：可以使用stylesheets自定义文本格式
+1. Bugfix: the 'Replace text' utility not working in the HTML editor  
+修正：html编辑器中替换文本不能正常工作的问题
+
+1. Added the 'List unlabelled info items' utility  
+增加：列出未加标签的条目
 
 1. Added a few pre-defined stylesheet items  
 增加：预设的一些stylesheet
@@ -100,13 +118,10 @@ JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArra
 增加：为插入html表格功能添加对话框
 
 1. Added the 'Open default content' and 'Auto-select to open' tool button on the content header bar  
-增加：在输入内容区域上方加入“打开缺省文本内容”和“自动显示首选内容”按钮
+增加：在条目内容标题栏上方加入“打开缺省文本内容”和“自动显示首选内容”按钮
 
 1. Added 'Custom styles' for individual info items to be highlighted in different font name/size/styles/colors  
 增加：自定义大纲文字的字体，颜色，大小等
-
-1. Added the action 'Click column header to sort items' within the plugins list  
-增加：插件管理窗口可以对插件排序
 
 1. Added the 'Delete' button in the 'Attachment - Open with' dialog box  
 增加：在【附件 -> 打开方式 -> 指定程序打开】对话框增加删除按钮
@@ -119,6 +134,19 @@ JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArra
 
 1. Added the 'Font size' option in the 'Edit plain text' and 'Edit Html source' plugins  
 增加：在“编辑HTML源代码”和“编辑纯文本”加入定义字体大小的选项
+
+1. Added the 'Bookmark' button in the 'Edit hyperlink' dialog box  
+增加：“编辑链接”窗口增加链接到书签的功能
+
+1. Added the 'Line spacing' option for default HTML formatting  
+增加：默认html格式增加定义行距的选项
+
+1. Added the 'Including trashed entries' option for replicating .nyf database  
+增加：复制数据库增加“包括删除条目”的选项
+
+1. Added the 'Markdown document.md' option in the [Attachments - New attachment] menu  
+增加：【附件 -> 新建附件】加入Markdown document.md
+
 
 ## Version 7.0.0 Beta-19 ##
 1. Tool button: 'Insert hyperlink ...'  
