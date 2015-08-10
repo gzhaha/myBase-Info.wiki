@@ -35,6 +35,7 @@
 
 1. Plugin: Recovery database  
 插件：增加恢复数据库插件，可以通过菜单【文件 -> 维护】找到
+![](https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-10_104413.png)
 
 1. Plugin: Image gallery for the convenience of viewing images attached in info items  
 插件：增加查看附件图片插件
@@ -60,10 +61,10 @@
 1. Enhancement: Refactor most of existing js plugins with the new JSAPI input() function for better usability  
 增强：使用新的JSAPI input()重新编写大部分js插件
 
-1. Enhancement: more HTML table editings (table/columns resizing, background color, and custom style)
+1. Enhancement: more HTML table editings (table/columns resizing, background color, and custom style)  
 增强：更丰富的表格编辑功能
 
-1. Enhancement: define bookmarks for paragraphs inside HTML content
+1. Enhancement: define bookmarks for paragraphs inside HTML content  
 增强：在html内定义书签，节点内容内部书签（锚点）
 
 1. Enhancement: more features with the Reminder window  
