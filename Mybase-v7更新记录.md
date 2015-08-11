@@ -34,26 +34,30 @@
 插件：增加导出 [key=value] 格式的数据到csv文件  
 
 1. Plugin: Recovery database  
-插件：增加恢复数据库插件，可以通过菜单【文件 -> 维护】找到
-![](https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-10_104413.png)
+插件：增加恢复数据库插件，可以通过菜单【文件 -> 维护】找到  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-10_104413.png"  width="65%" height="65%" />
 
 1. Plugin: Image gallery for the convenience of viewing images attached in info items  
-插件：增加查看附件图片插件
+插件：增加查看附件图片插件  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-11_220857.png"  width="90%" height="90%" />
 
 1. Plugin: Custom table style for sophisticated (IT) users to edit CSS properties for the current table with in a fillable form  
 插件：增加自定义表格风格插件，用户可以通过添加css属性实现。支持的css属性可以参考[http://www.w3.org/TR/CSS21/propidx.html](http://www.w3.org/TR/CSS21/propidx.html)
 
 1. Plugin: Add comments on the currently selected HTML content (paragraphs)  
-插件：对所选html内容加入评论，使用本功能后当鼠标放在html文本上将会出现相关内容。
+插件：对所选html内容当前段落加入评注，使用本功能后当鼠标放在html文本上将会出现相关评注内容。
 
 1. Enhancement: Enabled item HTML content to embed (link) local images stored in the database folder  
 增强：信息节点可以嵌入（链接）保存于数据库中的图片
 
 1. Enhancement: Enabled the plugin 'Edit plain text' to work with .md documents  
-增强：编辑纯文本可以打开.md附件
+增强：编辑纯文本可以打开和编辑md附件
 
 1. Enhancement: auto-load preferred markdown content (.md attachment) if any existing in an info item  
 增强：自动加载信息节点中的md附件
+
+1. Enhancement: auto-load preferred source code (.c/cpp/h/java/js/py/mm... attachments) if any existing in an info item, with source code syntax-highlighted  
+增强：自动加载并渲染附件里的源码文件（.c/cpp/h/java/js/py...）
 
 1. Enhancement: Attempts to download linked images via http when copying HTML content from web browsers  
 增强：当从网页复制内容时，尝试下载链接图片
@@ -125,7 +129,8 @@ JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArra
 增加：自定义大纲文字的字体，颜色，大小等
 
 1. Added the 'Delete' button in the 'Attachment - Open with' dialog box  
-增加：在【附件 -> 打开方式 -> 指定程序打开】对话框增加删除按钮
+增加：在【附件 -> 打开方式 -> 指定程序打开】对话框增加删除按钮  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-11_223737.png"  width="65%" height="65%" />
 
 1. Added the 'Show lines' option for the Outline tree view  
 增加：在【查看 -> 选项 -> 大纲】加入“显示大纲连线”的选项  
