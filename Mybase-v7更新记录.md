@@ -35,11 +35,11 @@
 
 1. Plugin: Recovery database  
 插件：增加恢复数据库插件，可以通过菜单【文件 -> 维护】找到  
-<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-10_104413.png"  width="65%" height="65%" />
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-10_104413.png"  width="70%" height="70%" />
 
 1. Plugin: Image gallery for the convenience of viewing images attached in info items  
 插件：增加查看附件图片插件  
-<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-11_220857.png"  width="90%" height="90%" />
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-11_220857.png"  width="95%" height="95%" />
 
 1. Plugin: Custom table style for sophisticated (IT) users to edit CSS properties for the current table with in a fillable form  
 插件：增加自定义表格风格插件，用户可以通过添加css属性实现。支持的css属性可以参考[http://www.w3.org/TR/CSS21/propidx.html](http://www.w3.org/TR/CSS21/propidx.html)
@@ -130,25 +130,29 @@ JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArra
 
 1. Added the 'Delete' button in the 'Attachment - Open with' dialog box  
 增加：在【附件 -> 打开方式 -> 指定程序打开】对话框增加删除按钮  
-<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-11_223737.png"  width="65%" height="65%" />
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-11_223737.png"  width="70%" height="70%" />
 
 1. Added the 'Show lines' option for the Outline tree view  
 增加：在【查看 -> 选项 -> 大纲】加入“显示大纲连线”的选项  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-12_104648.png"  width="60%" height="60%" />  
 
 1. Added the 'Find/Replace' function in the 'Edit plain text' and 'Edit Html source' plugins  
-增加：在“编辑HTML源代码”和“编辑纯文本”加入“寻找/替换”功能
+增加：在“编辑HTML源代码”和“编辑纯文本”加入“寻找/替换”功能  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-12_104800.png"  width="70%" height="70%" />
 
 1. Added the 'Font size' option in the 'Edit plain text' and 'Edit Html source' plugins  
 增加：在“编辑HTML源代码”和“编辑纯文本”加入定义字体大小的选项
 
 1. Added the 'Bookmark' button in the 'Edit hyperlink' dialog box  
-增加：“编辑链接”窗口增加链接到书签的功能
+增加：“编辑链接”窗口增加链接到书签的功能  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-12_104859.png"  width="70%" height="70%" />
 
 1. Added the 'Line spacing' option for default HTML formatting  
 增加：默认html格式增加定义行距的选项
 
 1. Added the 'Including trashed entries' option for replicating .nyf database  
-增加：复制数据库增加“包括删除条目”的选项
+增加：复制数据库增加“包括删除条目”的选项  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-12_104935.png"  width="50%" height="50%" />
 
 1. Added the 'Markdown document.md' option in the [Attachments - New attachment] menu  
 增加：【附件 -> 新建附件】加入Markdown document.md
