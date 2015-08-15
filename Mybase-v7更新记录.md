@@ -45,7 +45,8 @@
 插件：增加自定义表格风格插件，用户可以通过添加css属性实现。支持的css属性可以参考[http://www.w3.org/TR/CSS21/propidx.html](http://www.w3.org/TR/CSS21/propidx.html)
 
 1. Plugin: Add comments on the currently selected HTML content (paragraphs)  
-插件：对所选html内容当前段落加入评注，使用本功能后当鼠标放在html文本上将会出现相关评注内容。
+插件：对所选html内容当前段落加入评注，使用本功能后当鼠标放在html文本上将会出现相关评注内容。  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-15_220530.png"  width="50%" height="50%" />
 
 1. Enhancement: Enabled item HTML content to embed (link) local images stored in the database folder  
 增强：信息节点可以嵌入（链接）保存于数据库中的图片
@@ -123,7 +124,8 @@ JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArra
 增加：为插入html表格功能添加对话框
 
 1. Added the 'Open default content' and 'Auto-select to open' tool button on the content header bar  
-增加：在条目内容标题栏上方加入“打开缺省文本内容”和“自动显示首选内容”按钮
+增加：在条目内容标题栏上方加入“打开缺省文本内容”和“自动显示首选内容”按钮  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-14_125056.png"  width="50%" height="50%" />
 
 1. Added 'Custom styles' for individual info items to be highlighted in different font name/size/styles/colors  
 增加：自定义大纲文字的字体，颜色，大小等
@@ -148,7 +150,8 @@ JSAPI：增加[CByteArray](http://www.wjjsoft.com/mybase_v7_jsapi.html#CByteArra
 <img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-12_104859.png"  width="70%" height="70%" />
 
 1. Added the 'Line spacing' option for default HTML formatting  
-增加：默认html格式增加定义行距的选项
+增加：默认html格式增加定义行距的选项  
+<img src="https://raw.githubusercontent.com/gzhaha/myBase-Info/master/images/2015-08-14_124947.png"  width="60%" height="60%" />
 
 1. Added the 'Including trashed entries' option for replicating .nyf database  
 增加：复制数据库增加“包括删除条目”的选项  
